@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Oréal Beauty Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <img src="loreal-logo.svg" alt="L'Oréal logo" class="logo" />
+        <div>
+          <h1>L'Oréal Beauty Assistant</h1>
+          <p>Ask about skincare, makeup, haircare, fragrances, and routines.</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="chat-shell">
+      <section class="latest-question-box">
+        <p class="latest-question-label">Latest question</p>
+        <p id="latestQuestion" class="latest-question-text">Ask me about L'Oréal beauty products and routines.</p>
+      </section>
+
+      <section id="chatMessages" class="chat-messages">
+        <div class="message assistant">
+          <div class="bubble">
+            Hi! I’m your L'Oréal beauty assistant. I can help with skincare, makeup, haircare, fragrances, and beauty routines.
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="chat-input-area">
+      <input
+        id="userInput"
+        type="text"
+        placeholder="Try: Build me a simple skincare routine for dry skin"
+        autocomplete="off"
+      />
+      <button id="sendBtn">Send</button>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
